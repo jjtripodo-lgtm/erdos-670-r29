@@ -2,6 +2,10 @@
 
 A Lean 4 formalization of a negative answer to the fixed-dimension form of Erdős Problem 670.
 
+**External record (29 November 2026).** Google DeepMind's [Formal Conjectures project](https://github.com/google-deepmind/formal-conjectures/pull/7919) marks the universal fixed-dimension statement solved in the negative, cites the dimension-29 result, and links its Palomar proof. This is a formal-catalogue status update, not journal peer review.
+
+**Later improvement.** The separate [five-dimensional paper](https://hexagonmath.org/2612.00034v1) and [Lean companion](https://github.com/jjtripodo-lgtm/erdos-670-r5) improve the dimension and diameter bound. The registered R29 artifact and its verification scope remain unchanged.
+
 ## Registered formal statement and review scope (18 November 2026)
 
 **Palomar record:** [PALOMAR-2026-11-11-000002](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-11-000002) (registered 11 November 2026). This public package supplies the selected Lean source and the statement-comparison inputs. `Challenge.lean` contains intentional `sorry` placeholders because it is the *statement* side of the comparison; `Solution.lean` supplies the proofs. The [comparator configuration](comparator.json) selects both named theorems below and permits only `propext`, `Quot.sound` and `Classical.choice`. A registry verification report is evidence about these **exact formal statements**, not a scholarly novelty or independent human referee determination.
